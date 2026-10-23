@@ -15,6 +15,7 @@ TODO
 ### Copilot Event
 
 * [AC6 Recomp](https://github.com/sal063/AC6_recomp)
+* [Other AC6 Recomp](https://github.com/rapidsamphire/AC6Recomp)
 
 ## Sidebar Info
 
