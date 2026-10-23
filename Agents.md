@@ -9,6 +9,8 @@ A lot of these have been found from [this repository](https://github.com/obra/su
 * clide
 * openclaw
 
+there's a lot of good repos to sniff via [this file](https://github.com/corosolto/client/blob/main/skills-lock.json)
+
 If you know what these markers are for the given agent, please [open a ticket](https://github.com/SocksTheWolf/AgenticAlert/issues). Only absolute certain markers (no chance for false positives) will be added. 
 
 
