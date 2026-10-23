@@ -43,6 +43,8 @@ TODO
 ### Use AI
 
 * [waterfox](https://github.com/BrowserWorks/waterfox)
+* [will need other tests to fail](https://github.com/ooooooooooooooooooop/personal-ai)
+* [needs other tests to fail](https://github.com/corosolto/client)
 
 ### Don't Use AI
 
