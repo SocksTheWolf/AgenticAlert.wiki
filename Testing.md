@@ -1,0 +1,47 @@
+These are the pages to test on to make sure that coverage is good:
+
+## Contrib Data
+
+### Use AI
+
+* [SeaweedFS](https://github.com/seaweedfs/seaweedfs)
+* [zod](https://github.com/colinhacks/zod)
+* [bbhost](https://github.com/droogie/bbhost)
+
+### Don't Use AI
+
+TODO
+
+### Copilot Event
+
+* [AC6 Recomp](https://github.com/sal063/AC6_recomp)
+
+## Sidebar Info
+
+### Use AI
+
+* [therun frontend](https://github.com/therungg/therun-frontend)
+
+### Don't Use AI
+
+TODO
+
+## Submodules
+
+### Use AI
+
+* [Apocolype recomp](https://github.com/alexbeavs-ps1-ports/apocalypse-recomp)
+
+### Don't Use AI
+
+TODO
+
+## File Contents
+
+### Use AI
+
+* [waterfox](https://github.com/BrowserWorks/waterfox)
+
+### Don't Use AI
+
+TODO
