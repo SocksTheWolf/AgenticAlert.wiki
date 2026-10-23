@@ -6,7 +6,8 @@ A lot of these have been found from [this repository](https://github.com/obra/su
 * muse
 * kimi
 * devin
-
+* clide
+* openclaw
 
 If you know what these markers are for the given agent, please [open a ticket](https://github.com/SocksTheWolf/AgenticAlert/issues). Only absolute certain markers (no chance for false positives) will be added. 
 
