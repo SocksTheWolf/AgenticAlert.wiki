@@ -7,6 +7,7 @@ These are the pages to test on to make sure that coverage is good:
 * [SeaweedFS](https://github.com/seaweedfs/seaweedfs)
 * [zod](https://github.com/colinhacks/zod)
 * [bbhost](https://github.com/droogie/bbhost)
+* [openclaw](https://github.com/openclaw/openclaw)
 
 ### Don't Use AI
 
