@@ -48,8 +48,7 @@ TODO
 
 ### Don't Use AI
 
-TODO
-
+* [view all files](https://github.com/Rainchus/Donkey-Kong-64-Recompiled)
 
 ## React Reflowed
 
