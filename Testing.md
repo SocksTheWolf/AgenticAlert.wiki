@@ -48,7 +48,8 @@ TODO
 
 ### Hidden AI
 
-* [.gitignore](https://github.com/SocksTheWolf/AgenticAlert/tree/shadow-test)
+* [fixed test](https://github.com/SocksTheWolf/AgenticAlert/tree/shadow-test)
+* [used](https://github.com/domsvoboda/xodus-nexus)
 
 ### Don't Use AI
 
