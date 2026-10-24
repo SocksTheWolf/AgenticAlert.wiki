@@ -48,7 +48,7 @@ TODO
 
 ### Hidden AI
 
-* [.gitignore](https://github.com/SocksTheWolf/AgenticAlert/tree/aerhgrahaerhaehaerhaerhearher)
+* [.gitignore](https://github.com/SocksTheWolf/AgenticAlert/tree/shadow-test)
 
 ### Don't Use AI
 
