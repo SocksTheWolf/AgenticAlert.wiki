@@ -46,6 +46,10 @@ TODO
 * [will need other tests to fail](https://github.com/ooooooooooooooooooop/personal-ai)
 * [needs other tests to fail](https://github.com/corosolto/client)
 
+### Hidden AI
+
+* [.gitignore](https://github.com/SocksTheWolf/AgenticAlert/tree/aerhgrahaerhaehaerhaerhearher)
+
 ### Don't Use AI
 
 * [view all files](https://github.com/Rainchus/Donkey-Kong-64-Recompiled)
