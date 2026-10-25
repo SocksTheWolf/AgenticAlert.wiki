@@ -13,6 +13,7 @@ A lot of these have been found from [this repository](https://github.com/obra/su
 there's a lot of good repos to sniff via [this file](https://github.com/corosolto/client/blob/main/skills-lock.json)
 
 [sniff here too](https://github.com/punkpeye/awesome-mcp-servers)
+[and here](https://github.com/punkpeye/awesome-mcp-clients)
 
 # Add
 
