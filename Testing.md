@@ -61,6 +61,7 @@ TODO
 
 * [waterfox](https://github.com/BrowserWorks/waterfox)
 * [gemini extensions](https://github.com/qodo-ai/open-aware)
+* [tiles](https://github.com/tileshq/tiles)
 * [will need other tests to fail](https://github.com/ooooooooooooooooooop/personal-ai)
 * [needs other tests to fail](https://github.com/corosolto/client)
 * [needs other tests to fail](https://github.com/affaan-m/ECC)
