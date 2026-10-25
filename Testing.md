@@ -44,7 +44,7 @@ TODO
 
 ### Don't Use AI
 
-TODO
+* [UnleashedRecomp](https://github.com/hedge-dev/UnleashedRecomp)
 
 ## File Contents
 
