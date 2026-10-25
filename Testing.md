@@ -32,6 +32,7 @@ These are the pages to test on to make sure that coverage is good:
 
 * [therun frontend](https://github.com/therungg/therun-frontend)
 * [the big one](https://github.com/Skyvern-AI/skyvern)
+* [contrib will always fail](https://github.com/mintlify/starter)
 * [if gitcontrib fails, this as a fallback](https://github.com/affaan-m/ECC)
 
 ### Don't Use AI
