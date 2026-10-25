@@ -1,5 +1,9 @@
 These are the pages to test on to make sure that coverage is good:
 
+## General
+
+* [rea](https://github.com/morluto/rea)
+
 ## Contrib Data
 
 ### Use AI
@@ -22,7 +26,7 @@ TODO
 ### Use AI
 
 * [therun frontend](https://github.com/therungg/therun-frontend)
-* [holy shit](https://github.com/affaan-m/ECC)
+* [if gitcontrib fails, this as a fallback](https://github.com/affaan-m/ECC)
 
 ### Don't Use AI
 
@@ -45,6 +49,7 @@ TODO
 * [waterfox](https://github.com/BrowserWorks/waterfox)
 * [will need other tests to fail](https://github.com/ooooooooooooooooooop/personal-ai)
 * [needs other tests to fail](https://github.com/corosolto/client)
+* [needs other tests to fail](https://github.com/affaan-m/ECC)
 
 ### Hidden AI
 
