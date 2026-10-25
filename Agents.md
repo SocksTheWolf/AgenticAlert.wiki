@@ -1,4 +1,4 @@
-To Find agents:
+# Find
 
 * [This list](https://github.com/marketplace?category=ai-assisted&type=apps)
 * [This too](https://github.com/marketplace?type=apps&category=agent-apps)
@@ -13,6 +13,13 @@ A lot of these have been found from [this repository](https://github.com/obra/su
 there's a lot of good repos to sniff via [this file](https://github.com/corosolto/client/blob/main/skills-lock.json)
 
 [sniff here too](https://github.com/punkpeye/awesome-mcp-servers)
+
+# Add
+
+* [cto.new](https://github.com/marketplace/engine-labs) - need to find integration id
+* [kiro](https://github.com/marketplace/amazon-q-developer) - the new recommendation with the sunset
+* [linearcode](https://github.com/marketplace/linear-code)
+* [lovablebot](https://github.com/marketplace/lovablebot)
 
 ---
 
