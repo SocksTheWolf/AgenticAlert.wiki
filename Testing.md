@@ -18,6 +18,8 @@ These are the pages to test on to make sure that coverage is good:
 * [openclaw](https://github.com/openclaw/openclaw)
 * [jules](https://github.com/microsoft/ai-agents-for-beginners)
 * [kilo](https://github.com/Kilo-Org/kilocode)
+* [qodo](https://github.com/qodo-ai/agents)
+* [lovable](https://github.com/GPT-Engineer-App/sexy-couples-stories)
 
 ### Don't Use AI
 
@@ -27,7 +29,7 @@ These are the pages to test on to make sure that coverage is good:
 
 * [Other AC6 Recomp](https://github.com/rapidsamphire/AC6Recomp)
 
-## Sidebar Info
+## Metadata Info
 
 ### Use AI
 
@@ -55,6 +57,7 @@ TODO
 ### Use AI
 
 * [waterfox](https://github.com/BrowserWorks/waterfox)
+* [gemini extensions](https://github.com/qodo-ai/open-aware)
 * [will need other tests to fail](https://github.com/ooooooooooooooooooop/personal-ai)
 * [needs other tests to fail](https://github.com/corosolto/client)
 * [needs other tests to fail](https://github.com/affaan-m/ECC)
