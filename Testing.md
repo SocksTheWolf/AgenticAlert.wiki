@@ -23,6 +23,7 @@ TODO
 ### Use AI
 
 * [therun frontend](https://github.com/therungg/therun-frontend)
+* [holy shit](https://github.com/affaan-m/ECC)
 
 ### Don't Use AI
 
