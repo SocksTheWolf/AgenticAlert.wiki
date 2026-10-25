@@ -13,7 +13,7 @@ If we wanted to expand out file scanning, here's what we would scan for each fil
 
 ## Python
 
-Scan requirements.txt, look for the following:
+Scan requirements.txt or pyproject.toml, look for the following:
 ```
 # LangChain Core
 langchain
