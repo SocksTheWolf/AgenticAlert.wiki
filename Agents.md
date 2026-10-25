@@ -7,6 +7,8 @@ A lot of these have been found from [this repository](https://github.com/obra/su
 
 there's a lot of good repos to sniff via [this file](https://github.com/corosolto/client/blob/main/skills-lock.json)
 
+[sniff here too](https://github.com/punkpeye/awesome-mcp-servers)
+
 ---
 
 If we wanted to expand out file scanning, here's what we would scan for each file:
