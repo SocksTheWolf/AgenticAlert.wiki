@@ -17,6 +17,7 @@ These are the pages to test on to make sure that coverage is good:
 * [bbhost](https://github.com/droogie/bbhost)
 * [openclaw](https://github.com/openclaw/openclaw)
 * [jules](https://github.com/microsoft/ai-agents-for-beginners)
+* [kilo](https://github.com/Kilo-Org/kilocode)
 
 ### Don't Use AI
 
