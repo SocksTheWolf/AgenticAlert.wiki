@@ -17,9 +17,9 @@ Check the github marketplace. Anything over 4k installs has a chance to survive.
 
 ---
 
-# Packages
+# Package Dependency Scanning
 
-If we wanted to expand out file scanning, here's what we would scan for each file:
+If we wanted to expand out file scanning, here's what we would scan for each file. I do think this is super overkill and will just make the entire process slower.
 
 ## Python
 
