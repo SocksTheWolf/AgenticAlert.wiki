@@ -15,7 +15,6 @@ TODO
 
 ### Copilot Event
 
-* [AC6 Recomp](https://github.com/sal063/AC6_recomp)
 * [Other AC6 Recomp](https://github.com/rapidsamphire/AC6Recomp)
 
 ## Sidebar Info
@@ -51,6 +50,7 @@ TODO
 
 * [fixed test](https://github.com/SocksTheWolf/AgenticAlert/tree/shadow-test)
 * [used](https://github.com/domsvoboda/xodus-nexus)
+* [AC6 Recomp](https://github.com/sal063/AC6_recomp)
 
 ### Don't Use AI
 
