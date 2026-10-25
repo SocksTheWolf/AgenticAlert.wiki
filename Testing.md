@@ -1,4 +1,4 @@
-These are the pages to test on to make sure that coverage is good:
+These are the pages to test on to make sure that coverage is good. Should be obvious what the expected outcomes would be.
 
 ## General
 
