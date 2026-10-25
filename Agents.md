@@ -17,10 +17,8 @@ there's a lot of good repos to sniff via [this file](https://github.com/corosolt
 # Add
 
 * [cto.new](https://github.com/marketplace/engine-labs) - need to find integration id
-* [kiro](https://github.com/marketplace/amazon-q-developer) - the new recommendation with the sunset
+* [kiro](https://github.com/marketplace/amazon-q-developer) - find the new recommendation with the sunset
 * [linearcode](https://github.com/marketplace/linear-code) - might be genai, need to check
-* [lovablebot](https://github.com/marketplace/lovablebot)
-* [qodo](https://github.com/marketplace/qodo-merge-pro)
 
 ---
 
