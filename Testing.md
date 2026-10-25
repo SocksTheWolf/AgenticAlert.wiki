@@ -19,7 +19,7 @@ These are the pages to test on to make sure that coverage is good:
 
 ### Don't Use AI
 
-TODO
+* [codacy](https://github.com/codacy/git-version)
 
 ### Copilot Event
 
