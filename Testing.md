@@ -4,6 +4,10 @@ These are the pages to test on to make sure that coverage is good:
 
 * [rea](https://github.com/morluto/rea)
 
+## False Negative?
+
+* [fastapi](https://github.com/fastapi/fastapi) - When logged in, it shows that 2 users are blocked, but the git history doesn't show them, none of the genAI fingerprints are visible, it's just nothing. But it also has a shitload of emojis so idk.
+
 ## Contrib Data
 
 ### Use AI
