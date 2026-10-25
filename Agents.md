@@ -13,5 +13,8 @@ genai bros making super lists:
 # Add
 
 * [cto.new](https://github.com/marketplace/engine-labs) - need to find integration id
+* [sweep](https://github.com/marketplace/sweep-ai) - need to find integration
+* [chartdb](https://github.com/marketplace/chartdb) - need to find integration
+* [bito](https://github.com/marketplace/bito-s-ai-code-review-agent) - seems to have a lot of different integrations, need to find this one
 * muse
 * hermes
