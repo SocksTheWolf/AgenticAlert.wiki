@@ -13,6 +13,5 @@ genai bros making super lists:
 # Add
 
 * [cto.new](https://github.com/marketplace/engine-labs) - need to find integration id
-* [linearcode](https://github.com/marketplace/linear-code) - might be genai, need to check
 * muse
 * hermes
