@@ -1,3 +1,8 @@
+To Find agents:
+
+* [This list](https://github.com/marketplace?category=ai-assisted&type=apps)
+* [This too](https://github.com/marketplace?type=apps&category=agent-apps)
+
 A list of ai agents whose markers that need to be added/checked.
 
 A lot of these have been found from [this repository](https://github.com/obra/superpowers).
