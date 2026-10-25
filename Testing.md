@@ -23,6 +23,7 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 * [cline and more](https://github.com/cline/cline)
 * [freebuff & more](https://github.com/CodebuffAI/freebuff)
 * [trae](https://github.com/bytedance/trae-agent)
+* [charlie and tambo](https://github.com/tambo-ai/tambo)
 
 ### Don't Use AI
 
