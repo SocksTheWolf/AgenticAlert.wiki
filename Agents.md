@@ -23,6 +23,8 @@ there's a lot of good repos to sniff via [this file](https://github.com/corosolt
 
 ---
 
+# Packages
+
 If we wanted to expand out file scanning, here's what we would scan for each file:
 
 ## Python
