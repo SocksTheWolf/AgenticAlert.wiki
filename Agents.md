@@ -19,3 +19,41 @@ The following will NEVER be added because many very human repos use that to fuck
 * AGENTS.md
 * llm.txt
 * llm.[langcode].txt
+
+
+---
+
+If we wanted to expand out file scanning, here's what we would scan for each file:
+
+## Python
+
+Scan requirements.txt, look for the following:
+```
+# LangChain Core
+langchain
+langchain-core
+
+# OpenAI Integration
+langchain-openai
+openai
+
+# Anthropic Integration
+langchain-anthropic
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai
+google-generativeai
+
+# Hugging Face Integration
+langchain-huggingface
+transformers
+huggingface-hub
+```
+
+## NodeJS
+
+TODO (also a nightmare because nodejs has many different package file formats)
+
+## PHP
+
+Look at composer?
