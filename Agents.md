@@ -2,7 +2,7 @@
 
 Check the github marketplace. Anything over 4k installs has a chance to survive. Anything less will likely die.
 
-* [This list](https://github.com/marketplace?category=ai-assisted&type=apps) - the big bumpin list, has all the popular agents
+* [This list](https://github.com/marketplace?category=ai-assisted&type=apps) - the big bumpin list, has all the popular agents. Really only the first and second page are the most important
 * [This too](https://github.com/marketplace?type=apps&category=agent-apps) - apps mostly have less than 900 installs
 
 genai bros making super lists:
