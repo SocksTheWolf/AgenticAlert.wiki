@@ -22,6 +22,7 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 * [lovable](https://github.com/GPT-Engineer-App/sexy-couples-stories)
 * [cline and more](https://github.com/cline/cline)
 * [freebuff & more](https://github.com/CodebuffAI/freebuff)
+* [trae](https://github.com/bytedance/trae-agent)
 
 ### Don't Use AI
 
