@@ -27,6 +27,5 @@ genai bros making super lists:
 
 # Add
 
-* [cto.new](https://github.com/marketplace/engine-labs) - need to find integration id
 * [chartdb](https://github.com/marketplace/chartdb) - need to find integration
 * muse - may not have agents
