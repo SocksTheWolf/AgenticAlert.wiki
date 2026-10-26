@@ -7,6 +7,12 @@ Once you have a name of a bot, to get its ids `https://api.github.com/users/:nam
 
 If the account is not an integration, you'll find the integration id == account id.
 
+---
+
+You may, at very worst case, have to actually install the integration to get the id. There's no other way to find it.
+
+As such, Socks has started [KILLMONGERAI](https://github.com/KillmongerAI), a honeypot (meaning it doesn't use AI, but attracts AI agents) that can have integrations installed into it such that the ids can be exposed (ids only appear at the end of install).
+
 # Find
 
 Check the github marketplace. Anything over 4k installs has a chance to survive. Anything less will likely die.
