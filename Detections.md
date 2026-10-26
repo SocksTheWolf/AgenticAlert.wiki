@@ -82,6 +82,7 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * bito agent
 * bito pr
 * sweepai
+* ctonew
 
 > the PR versions are bots that work explicitly on pull requests.
 > their code is genAI, but can only be initiated by a pull request, wherever/whatever that origin might be
