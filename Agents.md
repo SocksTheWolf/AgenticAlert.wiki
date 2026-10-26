@@ -1,3 +1,12 @@
+# Get
+
+Once you have a name of a bot, to get its ids `https://api.github.com/users/:name`. There will be two ids present:
+
+1. Account ID (obvious) 
+2. Integration ID - this can be found via the avatar url for the account (for real, yes)
+
+If the account is not an integration, you'll find the integration id == account id.
+
 # Find
 
 Check the github marketplace. Anything over 4k installs has a chance to survive. Anything less will likely die.
