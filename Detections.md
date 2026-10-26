@@ -1,6 +1,8 @@
 These lists won't be ever be 100% matching with the script. Viewing the script's source code is how you can view everything. These lists are updated occasionally.
 
-### AI Agents
+# AI Agents
+
+(As of 1.2.8)
 
 > Over 65+ agents detected and warned about, including integrations you cannot block
 
@@ -86,7 +88,7 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 >
 > all of the above agents use genAI regardless of PR or not. Only genAI/LLM/GPT agents are allowed on this list.
 
-### genAI Recomp Based Modules
+# genAI Recomp Based Modules
 
 * psxrecomp
 * recomp-ui
@@ -95,9 +97,9 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * gbarecomp
 * ndsrecomp
 
-These are not perfect, and probably won't be due to fork limitations (see Caveats below).
+These are not perfect, and probably won't be due to fork limitations (see [Caveats](https://github.com/SocksTheWolf/AgenticAlert#caveats)).
 
-### File Markers
+# File Markers
 
 > I will no longer be updating this list, it will always be a partial list moving forward.   
 > We detect over 50+ different fingerprints; it's pretty much impossible to keep the lists 1:1 anymore.
