@@ -12,6 +12,6 @@
 
 # LINKS
 
-## [Install Script](https://github.com/SocksTheWolf/AgenticAlert/raw/refs/heads/main/agenticalert.user.js)
+## [Install Script](https://agenticalert.download/agenticalert.user.js)
 
 ## [List of Blockable Agents](https://gist.github.com/SocksTheWolf/860b9f932fd893b7f780b68c3f8baca5)
