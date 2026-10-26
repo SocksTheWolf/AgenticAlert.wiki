@@ -22,6 +22,5 @@ genai bros making super lists:
 # Add
 
 * [cto.new](https://github.com/marketplace/engine-labs) - need to find integration id
-* [sweep](https://github.com/marketplace/sweep-ai) - need to find integration
 * [chartdb](https://github.com/marketplace/chartdb) - need to find integration
 * muse - may not have agents
