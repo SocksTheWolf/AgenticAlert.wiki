@@ -46,7 +46,6 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * qodo ai pr
 * qodo-oss pr
 * lia ai
-* amazon auto ai
 * kiro agent
 * continue ai
 * aikido pr
