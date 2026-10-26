@@ -1,3 +1,5 @@
+These lists won't be ever be 100% matching with the script. Viewing the script's source code is how you can view everything. These lists are updated occasionally.
+
 ### AI Agents
 
 > Over 65+ agents detected and warned about, including integrations you cannot block
