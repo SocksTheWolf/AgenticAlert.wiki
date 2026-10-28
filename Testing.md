@@ -27,6 +27,7 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 * [charlie and tambo](https://github.com/tambo-ai/tambo)
 * [runbear](https://github.com/runbear-io/AutoBrain)
 * [manu & jules](https://github.com/nanbingxyz/5ire)
+* [warp and oz](https://github.com/warpdotdev/themes)
 
 ### Don't Use AI
 
