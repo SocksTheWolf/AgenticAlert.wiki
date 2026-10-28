@@ -66,6 +66,7 @@ TODO
 * [gemini extensions](https://github.com/qodo-ai/open-aware)
 * [tiles](https://github.com/tileshq/tiles)
 * [hermes](https://github.com/NousResearch/hermes-agent)
+* [evalbuff](https://github.com/CodebuffAI/evalbuff)
 * [will need other tests to fail](https://github.com/ooooooooooooooooooop/personal-ai)
 * [needs other tests to fail](https://github.com/corosolto/client)
 * [needs other tests to fail](https://github.com/affaan-m/ECC)
