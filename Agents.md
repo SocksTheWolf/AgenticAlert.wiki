@@ -28,4 +28,5 @@ genai bros making super lists:
 # Add
 
 * [chartdb](https://github.com/marketplace/chartdb) - need to find integration
+* [auggie](https://github.com/augmentcode/augment-action) - need to find integration, found user
 * muse - may not have agents
