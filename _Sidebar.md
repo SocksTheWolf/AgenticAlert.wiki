@@ -10,7 +10,7 @@
 
 ## [Agents Detected](https://github.com/SocksTheWolf/AgenticAlert/wiki/Detections)
 
-## [Future Considerations](https://github.com/SocksTheWolf/AgenticAlert/wiki/Dependency-Scanning)
+## [Future Considerations](https://github.com/SocksTheWolf/AgenticAlert/wiki/Scans)
 
 # LINKS
 
