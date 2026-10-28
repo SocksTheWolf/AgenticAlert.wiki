@@ -74,6 +74,7 @@ TODO
 ### Hidden AI
 
 * [fixed test](https://github.com/SocksTheWolf/AgenticAlert/tree/shadow-test)
+* [many hidden](https://github.com/possible055/relace-mcp)
 * [used](https://github.com/domsvoboda/xodus-nexus)
 * [AC6 Recomp](https://github.com/sal063/AC6_recomp)
 * [Syphon Filter 2](https://github.com/alexbeavs-ps1-ports/syphon-filter-2-recomp)
