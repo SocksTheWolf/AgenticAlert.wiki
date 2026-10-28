@@ -73,6 +73,11 @@ TODO
 * [needs other tests to fail](https://github.com/corosolto/client)
 * [needs other tests to fail](https://github.com/affaan-m/ECC)
 
+### Use AI but only have Agents.md
+
+* [This repo](https://github.com/chrissotraidis/kartpad)
+* [also this](https://github.com/chrissotraidis/galaxypad)
+
 ### Hidden AI
 
 * [fixed test](https://github.com/SocksTheWolf/AgenticAlert/tree/shadow-test)
