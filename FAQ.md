@@ -12,6 +12,11 @@ Yes, **but** it _ONLY COUNTS IF_ other genAI markers are present.
 
 If no other markers are present, then it is ignored.
 
+### Why do you not detect zed?
+
+Zed is weird. Out of the box, you can use it like a regular IDE, however it has super deep ties to genAI.
+Because there doesn't seem to be a way to detect if you are using zed for AI vs non-AI, we don't immediately detect `.zed` unless other markers are present, similar to AGENTS.md
+
 ### What's up with Copilot?
 
 Copilot has had some major accidents in the past, with [Microsoft forcing all commits to be attributed to using Copilot](https://github.com/microsoft/vscode/pull/310226) (even if it wasn't used).
