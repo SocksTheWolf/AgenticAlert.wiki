@@ -50,7 +50,8 @@ Couple reasons:
 Besides the:
 
 * Copilot incident
-* Submodule flags
+* Submodule scanning
+* People [adding MULTIPLE genAI file markers intentionally](https://github.com/stenzek/duckstation) to turn off genAI (which won't actually work)
 
 This is 100% accurate if it detects you used genAI.
 If the script is not sure, findings are marked as a warning.
