@@ -82,7 +82,8 @@ TODO
 #### With disabled network tests
 
 * [should flag as using](https://github.com/corosolto/client)
-* [has no settings file, so this should just immediately show all the bad files](https://github.com/affaan-m/ECC)
+* [has no claude settings file](https://github.com/affaan-m/ECC)
+* [has claude settings file with some matches](https://github.com/thedotmack/claude-mem)
 
 #### Should flag as warning
 
