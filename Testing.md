@@ -81,8 +81,8 @@ TODO
 
 #### With disabled network tests
 
-* [should flag bad](https://github.com/corosolto/client)
-* [same](https://github.com/affaan-m/ECC)
+* [should flag as using](https://github.com/corosolto/client)
+* [has no settings file, so this should just immediately show all the bad files](https://github.com/affaan-m/ECC)
 
 #### Should flag as warning
 
@@ -98,9 +98,12 @@ TODO
 * [fixed test](https://github.com/SocksTheWolf/AgenticAlert/tree/shadow-test)
 * [many hidden](https://github.com/possible055/relace-mcp)
 * [two hidden](https://github.com/punpckhdq/halo)
-* [used](https://github.com/domsvoboda/xodus-nexus)
 * [AC6 Recomp](https://github.com/sal063/AC6_recomp)
 * [Syphon Filter 2](https://github.com/alexbeavs-ps1-ports/syphon-filter-2-recomp)
+
+#### Only with Contribs off
+
+* [has hidden AI](https://github.com/domsvoboda/xodus-nexus)
 
 ### Don't Use AI
 
