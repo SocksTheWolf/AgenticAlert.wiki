@@ -87,6 +87,10 @@ TODO
 * [has allows](https://github.com/liam-hq/liam)
 * [also has allows](https://github.com/tidyverse/tidyverse.org)
 
+#### Dedupe should flag as error
+
+* [LoreOS](https://github.com/Syddl/LoreOS/)
+
 #### Should flag as warning (has high denials)
 
 * [duckstation](https://github.com/stenzek/duckstation)
