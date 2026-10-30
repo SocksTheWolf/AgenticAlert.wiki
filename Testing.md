@@ -90,6 +90,8 @@ TODO
 #### Dedupe should flag as error
 
 * [LoreOS](https://github.com/Syddl/LoreOS/)
+* [Has no allows, dedupe should flag](https://github.com/kube-logging/logging-operator)
+* [Same as this one](https://github.com/MilkyToblerone/Unity-Agent-Skill)
 
 #### Should flag as warning (has high denials)
 
