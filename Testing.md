@@ -85,6 +85,7 @@ TODO
 * [has no claude settings file](https://github.com/affaan-m/ECC)
 * [has claude settings file with some matches](https://github.com/thedotmack/claude-mem)
 * [has allows](https://github.com/liam-hq/liam)
+* [also has allows](https://github.com/tidyverse/tidyverse.org)
 
 #### Should flag as warning (has high denials)
 
