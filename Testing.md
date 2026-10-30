@@ -70,10 +70,10 @@ TODO
 * [gemini extensions](https://github.com/qodo-ai/open-aware)
 * [tiles](https://github.com/tileshq/tiles)
 * [hermes](https://github.com/NousResearch/hermes-agent)
-* [evalbuff](https://github.com/CodebuffAI/evalbuff)
 
 #### With contrib and metadata off
 
+* [evalbuff](https://github.com/CodebuffAI/evalbuff)
 * [will be marked as using](https://github.com/OpenRouterTeam/skills)
 * [same](https://github.com/ooooooooooooooooooop/personal-ai)
 
