@@ -77,15 +77,16 @@ TODO
 * [will be marked as using](https://github.com/OpenRouterTeam/skills)
 * [same](https://github.com/ooooooooooooooooooop/personal-ai)
 
-### Claude Config files
+### Claude Directories
 
 #### With disabled network tests
 
-* [should flag as using](https://github.com/corosolto/client)
+* [has file, no denials](https://github.com/corosolto/client)
 * [has no claude settings file](https://github.com/affaan-m/ECC)
 * [has claude settings file with some matches](https://github.com/thedotmack/claude-mem)
+* [has allows](https://github.com/liam-hq/liam)
 
-#### Should flag as warning
+#### Should flag as warning (has high denials)
 
 * [duckstation](https://github.com/stenzek/duckstation)
 
