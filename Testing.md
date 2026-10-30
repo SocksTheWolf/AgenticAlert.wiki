@@ -86,10 +86,10 @@ TODO
 * [has claude settings file with some matches](https://github.com/thedotmack/claude-mem)
 * [has allows](https://github.com/liam-hq/liam)
 * [also has allows](https://github.com/tidyverse/tidyverse.org)
+* [LoreOS](https://github.com/Syddl/LoreOS/)
 
 #### Dedupe should flag as error
 
-* [LoreOS](https://github.com/Syddl/LoreOS/)
 * [Has no allows, dedupe should flag](https://github.com/kube-logging/logging-operator)
 * [Same as this one](https://github.com/MilkyToblerone/Unity-Agent-Skill)
 
