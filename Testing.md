@@ -42,9 +42,11 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 ### Use AI
 
 * [therun frontend](https://github.com/therungg/therun-frontend)
-* [the big one](https://github.com/Skyvern-AI/skyvern)
-* [contrib will always fail](https://github.com/mintlify/starter)
-* [if gitcontrib fails, this as a fallback](https://github.com/affaan-m/ECC)
+
+#### If gitcontrib fails
+
+* [several matches](https://github.com/Skyvern-AI/skyvern)
+* [TONS of matches](https://github.com/affaan-m/ECC)
 
 ### Don't Use AI
 
@@ -69,10 +71,22 @@ TODO
 * [tiles](https://github.com/tileshq/tiles)
 * [hermes](https://github.com/NousResearch/hermes-agent)
 * [evalbuff](https://github.com/CodebuffAI/evalbuff)
-* [plugin checks (need other tests to fail)](https://github.com/OpenRouterTeam/skills)
-* [will need other tests to fail](https://github.com/ooooooooooooooooooop/personal-ai)
-* [needs other tests to fail](https://github.com/corosolto/client)
-* [needs other tests to fail](https://github.com/affaan-m/ECC)
+
+#### With contrib and metadata off
+
+* [will be marked as using](https://github.com/OpenRouterTeam/skills)
+* [same](https://github.com/ooooooooooooooooooop/personal-ai)
+
+### Claude Config files
+
+#### With disabled network tests
+
+* [should flag bad](https://github.com/corosolto/client)
+* [same](https://github.com/affaan-m/ECC)
+
+#### Should flag as warning
+
+* [duckstation](https://github.com/stenzek/duckstation)
 
 ### Use AI but only have Agents.md
 
