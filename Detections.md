@@ -2,7 +2,7 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 
 # AI Agents
 
-(As of 1.4.3)
+(As of 1.4.2)
 
 > Over 90+ agents detected and warned about, including integrations you cannot block
 
