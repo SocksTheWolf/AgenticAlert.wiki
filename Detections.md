@@ -2,9 +2,9 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 
 # AI Agents
 
-(As of 1.3.1)
+(As of 1.4.3)
 
-> Over 65+ agents detected and warned about, including integrations you cannot block
+> Over 90+ agents detected and warned about, including integrations you cannot block
 
 * cursor
 * claude
@@ -83,6 +83,21 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * bito pr
 * sweepai
 * ctonew
+* codesmith
+* baz pr
+* devlo AI
+* speakeasybot
+* speakeasy ai
+* ozagent
+* warp agent
+* warp factories pr
+* aider chat
+* junie agent
+* augmentbot
+* rp1bot
+* charmcrush
+* supersetbot
+* sazabi pr
 
 > the PR versions are bots that work explicitly on pull requests.
 > their code is genAI, but can only be initiated by a pull request, wherever/whatever that origin might be
