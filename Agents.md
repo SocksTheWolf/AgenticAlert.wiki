@@ -30,4 +30,5 @@ genai bros making super lists:
 * [chartdb](https://github.com/marketplace/chartdb) - need to find integration
 * [liam](https://github.com/liam-hq/liam) - look into
 * [auggie](https://github.com/augmentcode/augment-action) - need to find integration, found user
+* [this and all the bots it mentions](https://github.com/milind-soni/OpenMausBot)
 * muse - may not have agents
