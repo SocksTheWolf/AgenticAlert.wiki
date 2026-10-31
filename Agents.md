@@ -25,6 +25,8 @@ genai bros making super lists:
 * [sniff here too](https://github.com/punkpeye/awesome-mcp-servers)
 * [and here](https://github.com/punkpeye/awesome-mcp-clients) - sniffed oct 25th
 
+[agents mentioned here](https://github.com/lightpanda-io/browser)
+
 # Add
 
 * [chartdb](https://github.com/marketplace/chartdb) - need to find integration
