@@ -24,13 +24,11 @@ genai bros making super lists:
 
 * [sniff here too](https://github.com/punkpeye/awesome-mcp-servers)
 * [and here](https://github.com/punkpeye/awesome-mcp-clients) - sniffed oct 25th
-
-[agents mentioned here](https://github.com/lightpanda-io/browser)
+* [this list](https://vercel.com/docs/ai-gateway/coding-agents) - agents and markers added oct 31st
 
 # Add
 
 * [chartdb](https://github.com/marketplace/chartdb) - need to find integration
 * [liam](https://github.com/liam-hq/liam) - look into
 * [auggie](https://github.com/augmentcode/augment-action) - need to find integration, found user
-* [this and all the bots it mentions](https://github.com/milind-soni/OpenMausBot)
 * muse - may not have agents
