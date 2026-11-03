@@ -7,6 +7,8 @@ Once you have a name of a bot, to get its ids `https://api.github.com/users/:nam
 
 If the account is not an integration, you'll find the integration id == account id.
 
+If the bot account is "private" that means it's only used within an org. We don't bother tracking those unless there's no other sign of AI usage on a slop project.
+
 ---
 
 You may, at very worst case, have to actually install the integration to get the id. There's no other way to find it.
@@ -25,6 +27,10 @@ genai bros making super lists:
 * [sniff here too](https://github.com/punkpeye/awesome-mcp-servers)
 * [and here](https://github.com/punkpeye/awesome-mcp-clients) - sniffed oct 25th
 * [this list](https://vercel.com/docs/ai-gateway/coding-agents) - agents and markers added oct 31st
+
+### Other places
+
+* [This place has a few names of stuff to look at](https://hymalaia.mintlify.app/ai-configs/genAI-overview)
 
 # Add
 
