@@ -28,6 +28,7 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 * [runbear](https://github.com/runbear-io/AutoBrain)
 * [manu & jules](https://github.com/nanbingxyz/5ire)
 * [warp and oz](https://github.com/warpdotdev/themes)
+* [good amount of agents and files](https://github.com/lobehub/lobehub)
 
 ### Don't Use AI
 
