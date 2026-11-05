@@ -59,6 +59,7 @@ TODO
 ### Use AI
 
 * [Apocolype recomp](https://github.com/alexbeavs-ps1-ports/apocalypse-recomp)
+* [ps3recomp](https://github.com/YJuDeAd/gow-ascension-pc-port)
 
 ### Don't Use AI
 
@@ -119,6 +120,18 @@ TODO
 ### Don't Use AI
 
 * [view all files](https://github.com/Rainchus/Donkey-Kong-64-Recompiled)
+
+## Branch Scanning
+
+### Uses AI
+
+* [This should pick up a lot](https://github.com/Trinsic64/Heartfelt-Gold)
+* [This should pick up one](https://github.com/Trinsic64/Pokemon-Spectral-Dream)
+
+### Doesn't Use AI
+
+* [Us!](https://github.com/SocksTheWolf/AgenticAlert)
+* [duckstation](https://github.com/stenzek/duckstation)
 
 ## React Reflowed
 
