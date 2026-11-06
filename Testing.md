@@ -102,8 +102,7 @@ TODO
 
 ### Use AI but only have Agents.md
 
-* [This repo](https://github.com/chrissotraidis/kartpad)
-* [also this](https://github.com/chrissotraidis/galaxypad)
+TODO
 
 ### Hidden AI
 
@@ -127,6 +126,8 @@ TODO
 
 * [This should pick up a lot](https://github.com/Trinsic64/Heartfelt-Gold)
 * [This should pick up one](https://github.com/Trinsic64/Pokemon-Spectral-Dream)
+* [THIS WILL HAVE A TON, LIKE OVER 100+](https://github.com/chrissotraidis/kartpad)
+* [also this](https://github.com/chrissotraidis/galaxypad)
 
 ### Doesn't Use AI
 
