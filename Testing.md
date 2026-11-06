@@ -102,10 +102,6 @@ TODO
 
 * [duckstation](https://github.com/stenzek/duckstation)
 
-## Use AI but only have Agents.md
-
-TODO
-
 ## Hidden AI
 
 * [fixed test](https://github.com/SocksTheWolf/AgenticAlert/tree/shadow-test)
@@ -135,6 +131,10 @@ TODO
 
 * [Us!](https://github.com/SocksTheWolf/AgenticAlert)
 * [duckstation](https://github.com/stenzek/duckstation)
+
+## Has AGENTS.md
+
+TODO
 
 ## React Reflowed
 
