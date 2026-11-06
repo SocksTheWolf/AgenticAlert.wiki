@@ -127,6 +127,11 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * ps2recomp
 * recomp-ui
 * snesrecomp
+* nesrecomp
+* cdirecomp
+* xboxllr
+* xboxlle
+* smsggrecomp
 * segagenesisrecomp
 * gbarecomp
 * ndsrecomp
