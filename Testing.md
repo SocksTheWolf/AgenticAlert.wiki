@@ -41,6 +41,8 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 
 ## Metadata Info
 
+(hover over the label to check if metadata or gitcontrib)
+
 ### Use AI
 
 * [therun frontend](https://github.com/therungg/therun-frontend)
@@ -80,9 +82,14 @@ TODO
 * [will be marked as using](https://github.com/OpenRouterTeam/skills)
 * [same](https://github.com/ooooooooooooooooooop/personal-ai)
 
-### Claude Directories
+## Claude Directories
 
-#### With disabled network tests
+### Use AI
+
+* [Has no allows, dedupe should flag](https://github.com/kube-logging/logging-operator)
+* [Same as this one](https://github.com/MilkyToblerone/Unity-Agent-Skill)
+
+### With disabled network tests
 
 * [has file, no denials](https://github.com/corosolto/client)
 * [has no claude settings file](https://github.com/affaan-m/ECC)
@@ -91,20 +98,15 @@ TODO
 * [also has allows](https://github.com/tidyverse/tidyverse.org)
 * [LoreOS](https://github.com/Syddl/LoreOS/)
 
-#### Dedupe should flag as error
-
-* [Has no allows, dedupe should flag](https://github.com/kube-logging/logging-operator)
-* [Same as this one](https://github.com/MilkyToblerone/Unity-Agent-Skill)
-
-#### Should flag as warning (has high denials)
+### Should flag as warning (has high denials)
 
 * [duckstation](https://github.com/stenzek/duckstation)
 
-### Use AI but only have Agents.md
+## Use AI but only have Agents.md
 
 TODO
 
-### Hidden AI
+## Hidden AI
 
 * [fixed test](https://github.com/SocksTheWolf/AgenticAlert/tree/shadow-test)
 * [many hidden](https://github.com/possible055/relace-mcp)
@@ -112,7 +114,7 @@ TODO
 * [AC6 Recomp](https://github.com/sal063/AC6_recomp)
 * [Syphon Filter 2](https://github.com/alexbeavs-ps1-ports/syphon-filter-2-recomp)
 
-#### Only with Contribs off
+### Only with Contribs off
 
 * [has hidden AI](https://github.com/domsvoboda/xodus-nexus)
 
