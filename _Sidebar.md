@@ -14,6 +14,6 @@
 
 # LINKS
 
-## [Install Script](https://agenticalert.download/get)
+## [Install Script](https://agenticalert.download/now)
 
-## [List of Blockable Agents](https://gist.github.com/SocksTheWolf/860b9f932fd893b7f780b68c3f8baca5)
+## [Partial List of Blockable Agents](https://gist.github.com/SocksTheWolf/860b9f932fd893b7f780b68c3f8baca5)
