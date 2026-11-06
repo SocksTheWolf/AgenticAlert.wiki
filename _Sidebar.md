@@ -1,14 +1,14 @@
-# MOST IMPORTANT
-
-## [Test Cases](https://github.com/SocksTheWolf/AgenticAlert/wiki/Testing)
-
-## [Agents To Add](https://github.com/SocksTheWolf/AgenticAlert/wiki/Agents)
-
-# MISC
+# FOR USERS
 
 ## [FAQ](https://github.com/SocksTheWolf/AgenticAlert/wiki/FAQ)
 
 ## [Agents Detected](https://github.com/SocksTheWolf/AgenticAlert/wiki/Detections)
+
+# SOCKS NOTES
+
+## [Test Cases](https://github.com/SocksTheWolf/AgenticAlert/wiki/Testing)
+
+## [Agents To Add](https://github.com/SocksTheWolf/AgenticAlert/wiki/Agents)
 
 ## [Future Considerations](https://github.com/SocksTheWolf/AgenticAlert/wiki/Scans)
 
