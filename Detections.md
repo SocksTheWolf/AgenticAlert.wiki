@@ -122,6 +122,9 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 
 * psxrecomp
 * ps3recomp
+* ps2xrecomp
+* ps2xruntime
+* ps2recomp
 * recomp-ui
 * snesrecomp
 * segagenesisrecomp
