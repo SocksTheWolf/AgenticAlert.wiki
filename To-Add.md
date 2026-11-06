@@ -38,3 +38,10 @@ genai bros making super lists:
 * [liam](https://github.com/liam-hq/liam) - look into
 * [auggie](https://github.com/augmentcode/augment-action) - need to find integration, found user
 * muse - may not have agents
+
+
+## Potential Recomp Modules
+
+* https://github.com/ExpansionPak/DolRecomp
+* https://github.com/ant0-blase/GekkoAOT
+* 
