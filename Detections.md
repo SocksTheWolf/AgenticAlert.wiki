@@ -130,6 +130,7 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * nesrecomp
 * cdirecomp
 * xboxllr
+* gbrecompiled
 * xboxlle
 * smsggrecomp
 * segagenesisrecomp
