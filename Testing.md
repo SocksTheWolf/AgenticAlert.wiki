@@ -52,16 +52,14 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 * [several matches](https://github.com/Skyvern-AI/skyvern)
 * [TONS of matches](https://github.com/affaan-m/ECC)
 
-### Don't Use AI
-
-TODO
-
 ## Submodules
 
 ### Use AI
 
 * [Apocolype recomp](https://github.com/alexbeavs-ps1-ports/apocalypse-recomp)
 * [ps3recomp](https://github.com/YJuDeAd/gow-ascension-pc-port)
+* [ps2recomp](https://github.com/jcsix694/def-jam-vendetta-recomp)
+* [again but separated](https://github.com/kokolika/ps2recomp_eternal_ring_ps2)
 
 ### Don't Use AI
 
