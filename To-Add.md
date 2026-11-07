@@ -1,4 +1,31 @@
-# Get
+# Sniffing Readmes
+
+Scan for popular stupid model names in the readme, or certain phrases. We can't be perfect but we can try.
+
+Readmes:
+
+* https://github.com/aras-p/glsl-optimizer
+
+---
+
+# To Add
+
+## Agents
+
+* [chartdb](https://github.com/marketplace/chartdb) - need to find integration
+* [liam](https://github.com/liam-hq/liam) - look into
+* [auggie](https://github.com/augmentcode/augment-action) - need to find integration, found user
+* muse - may not have agents
+
+## Potential Recomp Modules
+
+* https://github.com/ExpansionPak/DolRecomp
+* https://github.com/ant0-blase/GekkoAOT
+
+---
+
+# Adding Agents
+## Get
 
 Once you have a name of a bot, to get its ids `https://api.github.com/users/:name`. There will be two ids present:
 
@@ -13,9 +40,9 @@ If the bot account is "private" that means it's only used within an org. We don'
 
 You may, at very worst case, have to actually install the integration to get the id. There's no other way to find it.
 
-As such, Socks has started [KILLMONGERAI](https://github.com/KillmongerAI), a honeypot (meaning it doesn't use AI, but attracts AI agents) that can have integrations installed into it such that the ids can be exposed (ids only appear at the end of install).
+As such, Socks has started [KILLMONGERAI](https://github.com/KillmongerAI), a honeypot (meaning it doesn't use AI, but attracts AI agents) that can have integrations installed into it such that the ids can be exposed (ids only appear at the end of install). So far, has not needed to be used.
 
-# Find
+## Find
 
 Check the github marketplace. Anything over 4k installs has a chance to survive. Anything less will likely die.
 
@@ -31,17 +58,3 @@ genai bros making super lists:
 ### Other places
 
 * [This place has a few names of stuff to look at](https://hymalaia.mintlify.app/ai-configs/genAI-overview)
-
-# Add
-
-* [chartdb](https://github.com/marketplace/chartdb) - need to find integration
-* [liam](https://github.com/liam-hq/liam) - look into
-* [auggie](https://github.com/augmentcode/augment-action) - need to find integration, found user
-* muse - may not have agents
-
-
-## Potential Recomp Modules
-
-* https://github.com/ExpansionPak/DolRecomp
-* https://github.com/ant0-blase/GekkoAOT
-* 
