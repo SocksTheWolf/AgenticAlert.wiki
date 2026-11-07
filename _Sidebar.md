@@ -8,7 +8,7 @@
 
 ## [Test Cases](https://github.com/SocksTheWolf/AgenticAlert/wiki/Testing)
 
-## [Agents To Add](https://github.com/SocksTheWolf/AgenticAlert/wiki/Agents)
+## [Agents To Add](https://github.com/SocksTheWolf/AgenticAlert/wiki/To-Add)
 
 ## [Future Considerations](https://github.com/SocksTheWolf/AgenticAlert/wiki/Scans)
 
