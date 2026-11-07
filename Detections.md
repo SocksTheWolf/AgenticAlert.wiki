@@ -120,6 +120,8 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 
 # genAI Recomp Based Modules
 
+(as of 1.4.11)
+
 * psxrecomp
 * ps3recomp
 * ps2xrecomp
@@ -135,9 +137,11 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * smsggrecomp
 * segagenesisrecomp
 * gbarecomp
+* gbrecomp
 * ndsrecomp
-
-These are not perfect, and probably won't be due to fork limitations (see [Caveats](https://github.com/SocksTheWolf/AgenticAlert#caveats)).
+* snowboardkids2-decomp
+* snowboardkids-decomp
+* xboxrecomp
 
 # File Markers
 
