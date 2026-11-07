@@ -121,7 +121,7 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 
 # genAI Recomp Based Modules
 
-(as of 1.4.13)
+(as of 1.4.15)
 
 * psxrecomp
 * ps3recomp
@@ -140,11 +140,15 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * gbarecomp
 * gbrecomp
 * ndsrecomp
+* xboxrecomp
+
+## Game specific modules
+
 * snowboardkids2-decomp
 * snowboardkids-decomp
-* xboxrecomp
 * smstrikers-decomp
 * mscharged-decomp
+* hm64-decomp
 
 # File Markers
 
