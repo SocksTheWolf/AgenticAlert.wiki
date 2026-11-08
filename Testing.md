@@ -151,10 +151,16 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 
 ## Description Scanning
 
+### Using GenAI
+
 * https://github.com/Code-6dof/pacman-party-decomp
 * https://github.com/tomo-decomp/tc-decomp
 * https://github.com/AsadSi/ocarina-of-time-recomp-runtime
 * https://github.com/UnseenSonic/segasonic-recompiled
+
+### Not using genAI
+
+TODO
 
 ## React Reflowed
 
