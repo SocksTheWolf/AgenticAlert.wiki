@@ -8,6 +8,10 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 
 * [fastapi](https://github.com/fastapi/fastapi) - When logged in, it shows that 2 users are blocked, but the git history doesn't show them, none of the genAI fingerprints are visible, it's just nothing. But it also has a shitload of emojis so idk.
 
+## Readme Scanning
+
+Follow the repos here until this can be moved into the wiki: https://github.com/SocksTheWolf/AgenticAlert/issues/29
+
 ## Contrib Data
 
 ### Use AI
