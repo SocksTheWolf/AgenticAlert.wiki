@@ -116,6 +116,7 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 * [two hidden](https://github.com/punpckhdq/halo)
 * [AC6 Recomp](https://github.com/sal063/AC6_recomp)
 * [Syphon Filter 2](https://github.com/alexbeavs-ps1-ports/syphon-filter-2-recomp)
+* [abstra](https://github.com/SkylakeXx/rebuild-attention)
 
 ### Only with Contribs off
 
@@ -173,10 +174,19 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/UnseenSonic/segasonic-recompiled
 * https://github.com/daniel-madrid-07/weeping-of-the-empire
 * https://github.com/DomazinUS/RaceWave46
+* https://github.com/cjpablo92/nodejs-ai-code-review-action
 
 ### Not using genAI
 
-TODO
+* https://github.com/claireejane/clairescatcafe
+* https://github.com/urki1248/CPP_Programs
+* https://github.com/adithya-s-sekhar/advanced-youtube-client-ayc
+* https://github.com/MatthijsHogendoorn/eersteproject
+* https://github.com/emilyyadamss/wordle
+* https://github.com/LynnKhine/Gamified
+* https://github.com/mgloc/c-python-interpreter
+* https://github.com/3hal0n/Workspace-Sync (used in generating docs but might only be one file?)
+* https://github.com/JonahFicklin/Slay-The-Spire-2-Normal-Dude-Character-Mod
 
 ## React Reflowed
 
