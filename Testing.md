@@ -187,6 +187,8 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/mgloc/c-python-interpreter
 * https://github.com/3hal0n/Workspace-Sync (used in generating docs but might only be one file?)
 * https://github.com/JonahFicklin/Slay-The-Spire-2-Normal-Dude-Character-Mod
+* https://github.com/GuiTaglietti/DocuRag
+* https://github.com/BashirTowdiee/EventLab
 
 ## React Reflowed
 
