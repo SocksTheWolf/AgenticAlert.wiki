@@ -147,7 +147,16 @@ TODO
 
 Follow the repos here until this can be moved into the wiki: https://github.com/SocksTheWolf/AgenticAlert/issues/29
 
+### Using genAI
+
 * https://github.com/DaKaufeeBoii/GemTrio
+* https://github.com/aras-p/glsl-optimizer
+* https://github.com/flyngmt/Nookery
+
+### Not using genAI
+
+TODO
+
 
 ## Description Scanning
 
@@ -157,6 +166,8 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/tomo-decomp/tc-decomp
 * https://github.com/AsadSi/ocarina-of-time-recomp-runtime
 * https://github.com/UnseenSonic/segasonic-recompiled
+* https://github.com/daniel-madrid-07/weeping-of-the-empire
+* https://github.com/DomazinUS/RaceWave46
 
 ### Not using genAI
 
