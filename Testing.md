@@ -163,7 +163,6 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/KILLinefficiency/Kal
 * https://github.com/WebMaka/CageMakerPRCG
 
-
 ## Description Scanning
 
 ### Using GenAI
@@ -187,8 +186,11 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/mgloc/c-python-interpreter
 * https://github.com/3hal0n/Workspace-Sync (used in generating docs but might only be one file?)
 * https://github.com/JonahFicklin/Slay-The-Spire-2-Normal-Dude-Character-Mod
-* https://github.com/GuiTaglietti/DocuRag
-* https://github.com/BashirTowdiee/EventLab
+
+### Special Cases
+
+* [Should AGENTS.md, no description flag](https://github.com/BashirTowdiee/EventLab)
+* [ai driven phrase should be the red flag](https://github.com/GuiTaglietti/DocuRag)
 
 ## React Reflowed
 
