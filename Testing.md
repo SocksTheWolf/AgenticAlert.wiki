@@ -12,6 +12,8 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 
 Follow the repos here until this can be moved into the wiki: https://github.com/SocksTheWolf/AgenticAlert/issues/29
 
+* https://github.com/DaKaufeeBoii/GemTrio
+
 ## Contrib Data
 
 ### Use AI
