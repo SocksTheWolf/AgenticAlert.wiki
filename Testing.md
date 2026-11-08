@@ -42,7 +42,7 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 
 ### No Contributor Data
 
-* [This project](https://github.com/tomo-decomp/tld-recomp) - should early out of the contrib fetch
+* [This project](https://github.com/tomo-decomp/tld-recomp) - should early out of the contrib fetch (look for `AgenticAlert: fetch returned explicit unusable JSON structure` warning in console)
 
 ## Metadata Info
 
