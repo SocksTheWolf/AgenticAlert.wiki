@@ -152,6 +152,7 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/DaKaufeeBoii/GemTrio
 * https://github.com/aras-p/glsl-optimizer
 * https://github.com/flyngmt/Nookery
+* https://github.com/jaylikesbunda/CrashoftheTitans-Wiicomp
 
 ### Not using genAI
 
