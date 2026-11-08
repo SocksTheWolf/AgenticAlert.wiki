@@ -40,6 +40,10 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 
 * [Other AC6 Recomp](https://github.com/rapidsamphire/AC6Recomp)
 
+### No Contributor Data
+
+* [This project](https://github.com/tomo-decomp/tld-recomp) - should early out of the contrib fetch
+
 ## Metadata Info
 
 (hover over the label to check if metadata or gitcontrib)
