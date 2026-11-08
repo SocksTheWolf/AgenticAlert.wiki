@@ -124,6 +124,7 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 ### Don't Use AI
 
 * [view all files](https://github.com/Rainchus/Donkey-Kong-64-Recompiled)
+* [.fx test](https://github.com/SolarCookies/TiP-Recomp)
 
 ## Branch Scanning
 
@@ -153,10 +154,13 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/aras-p/glsl-optimizer
 * https://github.com/flyngmt/Nookery
 * https://github.com/jaylikesbunda/CrashoftheTitans-Wiicomp
+* https://github.com/chiragdhigan001/Devops-Pilot
 
 ### Not using genAI
 
-TODO
+* https://github.com/PCCxGECA/CODEWAR
+* https://github.com/KILLinefficiency/Kal
+* https://github.com/WebMaka/CageMakerPRCG
 
 
 ## Description Scanning
