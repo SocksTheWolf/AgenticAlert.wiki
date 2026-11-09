@@ -143,6 +143,17 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * xboxrecomp
 * NWiiRecomp
 * vbrecomp
+* apple2recomp
+* vic20recomp
+* model2recomp
+* model3recomp
+* zxrecomp
+* macrecomp
+* gmrecomp
+* systemes3recomp
+* lindberghrecomp
+* psp-web-recomp
+* ps2-web-recomp
 
 ## Game specific modules
 
