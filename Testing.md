@@ -69,6 +69,7 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 ### Module hidden in .gitmodules
 
 * [sbk1 recomp](https://github.com/cdlewis/snowboardkids-recomp)
+* https://github.com/undecuple/project-helghast
 
 ### Don't Use AI
 
