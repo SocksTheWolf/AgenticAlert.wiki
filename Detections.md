@@ -2,7 +2,7 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 
 # AI Agents
 
-(As of 1.4.14)
+(As of 1.5.5)
 
 > Over 90+ agents detected and warned about, including integrations you cannot block
 
@@ -121,7 +121,7 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 
 # genAI Recomp Based Modules
 
-(as of 1.4.15)
+(as of 1.5.5)
 
 * psxrecomp
 * ps3recomp
@@ -141,6 +141,8 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * gbrecomp
 * ndsrecomp
 * xboxrecomp
+* NWiiRecomp
+* vbrecomp
 
 ## Game specific modules
 
