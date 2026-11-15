@@ -31,6 +31,7 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 * [warp and oz](https://github.com/warpdotdev/themes)
 * [good amount of agents and files](https://github.com/lobehub/lobehub)
 * [shelly](https://github.com/FiloSottile/typage)
+* [mistral](https://github.com/SOVEREIGN-NET/The-Sovereign-Network)
 
 ### Don't Use AI
 
