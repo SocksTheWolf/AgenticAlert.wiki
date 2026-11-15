@@ -81,12 +81,13 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 
 * [waterfox](https://github.com/BrowserWorks/waterfox)
 * [gemini extensions](https://github.com/qodo-ai/open-aware)
-* [tiles](https://github.com/tileshq/tiles)
 * [hermes](https://github.com/NousResearch/hermes-agent)
+* [void](https://github.com/qrtl/hls-oca)
 
 #### With contrib and metadata off
 
 * [evalbuff](https://github.com/CodebuffAI/evalbuff)
+* [tiles](https://github.com/tileshq/tiles)
 * [will be marked as using](https://github.com/OpenRouterTeam/skills)
 * [same](https://github.com/ooooooooooooooooooop/personal-ai)
 
