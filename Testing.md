@@ -1,5 +1,7 @@
 These are the pages to test on to make sure that coverage is good. Should be obvious what the expected outcomes would be.
 
+**DO NOT HARASS ANYONE ON THIS LIST. I USE THIS FOR TESTING.**
+
 ## General
 
 * [rea](https://github.com/morluto/rea)
@@ -154,7 +156,6 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 
 ### Using genAI
 
-* https://github.com/DaKaufeeBoii/GemTrio
 * https://github.com/aras-p/glsl-optimizer
 * https://github.com/flyngmt/Nookery
 * https://github.com/jaylikesbunda/CrashoftheTitans-Wiicomp
