@@ -165,6 +165,7 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/PCCxGECA/CODEWAR
 * https://github.com/KILLinefficiency/Kal
 * https://github.com/WebMaka/CageMakerPRCG
+* https://github.com/Sewer56/XboxRecomp2
 
 ## Description Scanning
 
