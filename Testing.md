@@ -160,6 +160,7 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/flyngmt/Nookery
 * https://github.com/jaylikesbunda/CrashoftheTitans-Wiicomp
 * https://github.com/chiragdhigan001/Devops-Pilot
+* https://github.com/minimalice92/bloodwake-recomp
 
 ### Not using genAI
 
@@ -179,6 +180,7 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/daniel-madrid-07/weeping-of-the-empire
 * https://github.com/DomazinUS/RaceWave46
 * https://github.com/cjpablo92/nodejs-ai-code-review-action
+* [xboxrecomp](https://github.com/aknavj/scghost-recomp)
 
 ### Not using genAI
 
