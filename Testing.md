@@ -145,6 +145,7 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 
 * [Us!](https://github.com/SocksTheWolf/AgenticAlert)
 * [duckstation](https://github.com/stenzek/duckstation)
+* [this obs plugin](https://github.com/WarmUpTill/SceneSwitcher)
 
 ## Has AGENTS.md
 
