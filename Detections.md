@@ -124,7 +124,7 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 
 # genAI Recomp Based Modules
 
-(as of 1.5.5)
+(as of 1.5.21)
 
 * psxrecomp
 * ps3recomp
@@ -157,6 +157,7 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * lindberghrecomp
 * psp-web-recomp
 * ps2-web-recomp
+* wiicompiled
 
 ## Game specific modules
 
