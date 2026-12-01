@@ -1,13 +1,3 @@
-# Sniffing Readmes
-
-Scan for popular stupid model names in the readme, or certain phrases. We can't be perfect but we can try.
-
-Readmes:
-
-* https://github.com/aras-p/glsl-optimizer
-
----
-
 # To Add
 
 ## Agents
