@@ -16,7 +16,9 @@ If no other markers are present, then it is ignored.
 
 Zed is weird. Out of the box, you can use it like a regular IDE, however it has super deep ties to genAI.
 
-Because there doesn't seem to be a way to detect if you are using zed for AI vs non-AI, we don't immediately detect `.zed` unless other markers are present, similar to AGENTS.md
+Because there doesn't seem to be a way to detect if you are using zed for AI vs non-AI, we don't immediately detect `.zed` unless other markers are present, similar to AGENTS.md.
+
+[See this comment](https://github.com/SocksTheWolf/AgenticAlert/issues/46#issuecomment-7297760790).
 
 ### What's up with Copilot?
 
