@@ -94,6 +94,10 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 * [will be marked as using](https://github.com/OpenRouterTeam/skills)
 * [same](https://github.com/ooooooooooooooooooop/personal-ai)
 
+#### Only has zed
+
+* https://github.com/alextudorica/meteor-science-firmware
+
 ## Claude Directories
 
 ### Use AI
@@ -146,10 +150,6 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 * [Us!](https://github.com/SocksTheWolf/AgenticAlert)
 * [duckstation](https://github.com/stenzek/duckstation)
 * [this obs plugin](https://github.com/WarmUpTill/SceneSwitcher)
-
-## Has AGENTS.md
-
-TODO
 
 ## Readme Scanning
 
