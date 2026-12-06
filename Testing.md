@@ -87,6 +87,11 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 * [hermes](https://github.com/NousResearch/hermes-agent)
 * [void](https://github.com/qrtl/hls-oca)
 
+#### Big File List
+
+* https://github.com/VISHAL-1272007/ai-tutor-jarvis
+* https://github.com/HaroonEhsas1/predictor
+
 #### With contrib and metadata off
 
 * [evalbuff](https://github.com/CodebuffAI/evalbuff)
