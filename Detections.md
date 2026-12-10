@@ -2,9 +2,9 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 
 # AI Agents
 
-(As of 1.5.14)
+(As of 1.6.6)
 
-> Over 90+ agents detected and warned about, including integrations you cannot block
+> Over 100+ agents detected and warned about, including integrations you cannot block
 
 * cursor
 * claude
@@ -116,6 +116,7 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * mistral ai
 * pochi agent
 * kody ai pr
+* minmax ai
 
 > the PR versions are bots that work explicitly on pull requests.
 > their code is genAI, but can only be initiated by a pull request, wherever/whatever that origin might be
