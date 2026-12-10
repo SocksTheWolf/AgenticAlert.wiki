@@ -167,6 +167,8 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/jaylikesbunda/CrashoftheTitans-Wiicomp
 * https://github.com/chiragdhigan001/Devops-Pilot
 * https://github.com/minimalice92/bloodwake-recomp
+* https://github.com/MiniMax-AI/MiniMax-01
+* https://github.com/TheStreamCode/hermes-muse-code
 
 ### Not using genAI
 
@@ -174,6 +176,7 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/KILLinefficiency/Kal
 * https://github.com/WebMaka/CageMakerPRCG
 * https://github.com/Sewer56/XboxRecomp2
+* https://github.com/Cledersonbc/tic-tac-toe-minimax
 
 ## Description Scanning
 
@@ -187,6 +190,7 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/DomazinUS/RaceWave46
 * https://github.com/cjpablo92/nodejs-ai-code-review-action
 * [xboxrecomp](https://github.com/aknavj/scghost-recomp)
+* https://github.com/TheStreamCode/hermes-muse-code
 
 ### Not using genAI
 
@@ -204,6 +208,7 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 
 * [Should AGENTS.md, no description flag](https://github.com/BashirTowdiee/EventLab)
 * [ai driven phrase should be the red flag](https://github.com/GuiTaglietti/DocuRag)
+* [Turn off network scans](https://github.com/mw00/project-maya)
 
 ## React Reflowed
 
