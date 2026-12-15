@@ -74,6 +74,10 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 * [sbk1 recomp](https://github.com/cdlewis/snowboardkids-recomp)
 * https://github.com/undecuple/project-helghast
 
+### Mention in the README
+* [pcrecomp](https://github.com/codepdbh/nfsu2-recompiled)
+* [cosmo](https://github.com/notnout/cosmo-smooth)
+
 ### Don't Use AI
 
 * [UnleashedRecomp](https://github.com/hedge-dev/UnleashedRecomp)
