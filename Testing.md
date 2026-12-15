@@ -172,6 +172,8 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/chiragdhigan001/Devops-Pilot
 * https://github.com/minimalice92/bloodwake-recomp
 * https://github.com/MiniMax-AI/MiniMax-01
+* https://github.com/YesterMester/TheSimpsonsGameRecomp
+* https://github.com/codepdbh/nfsu2-recompiled
 * https://github.com/TheStreamCode/hermes-muse-code
 
 ### Not using genAI
