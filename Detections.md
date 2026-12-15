@@ -125,7 +125,7 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 
 # genAI Recomp Based Modules
 
-(as of 1.5.21)
+(as of 1.6.7)
 
 * psxrecomp
 * ps3recomp
