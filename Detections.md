@@ -159,6 +159,16 @@ These lists won't be ever be 100% matching with the script. Viewing the script's
 * psp-web-recomp
 * ps2-web-recomp
 * wiicompiled
+* moderngekko
+* switchrecomp
+* switch2recomp
+* gamerecomp
+* linuxrecomp
+* gititdoneboi/enhanced-cosmo, notnout/enhanced-cosmo
+* digows/cosmo
+* sp00nznet/pcrecomp
+* sp00nznet/netrecomp
+* tomoeko/recompcore, aharonahdoot/recompcore, expansionpak/recompcore, specialk/recompcore
 
 ## Game specific modules
 
