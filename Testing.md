@@ -107,6 +107,10 @@ These are the pages to test on to make sure that coverage is good. Should be obv
 
 * https://github.com/alextudorica/meteor-science-firmware
 
+#### No AI
+
+* https://github.com/d0sboots/PerfectTower
+
 ## Claude Directories
 
 ### Use AI
