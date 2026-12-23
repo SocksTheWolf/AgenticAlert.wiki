@@ -179,6 +179,7 @@ Follow the repos here until this can be moved into the wiki: https://github.com/
 * https://github.com/YesterMester/TheSimpsonsGameRecomp
 * https://github.com/codepdbh/nfsu2-recompiled
 * https://github.com/TheStreamCode/hermes-muse-code
+* https://github.com/jakiestfu/hornet
 
 ### Not using genAI
 
